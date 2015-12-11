@@ -5,6 +5,10 @@ Second Presentation: https://docs.google.com/presentation/d/1cjPKR1gLIZrG1QEP_GH
 
 Final Presentation: https://docs.google.com/presentation/d/128uDM1ulRstcEK-8ozzCCmZsTmZoIL-k_PzNyG0qH1o/edit?usp=sharing
 
+## Videos
+KickStarter: https://youtu.be/KsPsiyCkWCo
+
+Demo: https://youtu.be/lvlq9gg_jTA
 
 ## Spreadsheets
 Data Set 1: https://docs.google.com/spreadsheets/d/1Jz8d-u_Eo7Skxm7qaDIk5qSaVl6_nxG7Qz-uCl1RVgg/edit?usp=sharing
